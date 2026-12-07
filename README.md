@@ -126,4 +126,6 @@ Developed by: Rajan Robotics
 Category: ESP32 | IoT | Smart Agriculture
 Hardware: ESP32 DevKit V1
 
+![ESP32 Smart Soil Moisture Monitoring](ESP32_Soil_Moisture_Monitoring.png)
+
 Vision to Reality – Rajan Robotics
